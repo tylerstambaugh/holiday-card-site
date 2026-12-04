@@ -82,7 +82,7 @@ export const Archive: React.FC = () => {
             photoFrontPath: Front2026,
             photoBackPath: Back2026,
             year: 2026,
-            projectInspiration: "https://en.wikipedia.org/wiki/Star_Wars",
+            projectInspiration: "https://en.wikipedia.org/wiki/The_Legend_of_Zelda",
             requireWarning: false
         },
     ]
